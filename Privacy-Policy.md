@@ -1,0 +1,1 @@
+No personal data whatsoever is recorded or stored.
