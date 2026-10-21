@@ -32,7 +32,7 @@ You can also do it the classic way: open gimporter on the device and pick the tr
 
 Found the trailhead, the car park or a meeting point on your phone? Share it to gexporter:
 
-- from **Google Maps** (place links, including short `maps.app.goo.gl` links; for a shared route, its destination arrives with the next gexporter update),
+- from **Google Maps** (place links, including short `maps.app.goo.gl` links; for a shared route, its destination is used (gexporter 20.3.2 and newer)),
 - from **Organic Maps** (`omaps.app` links),
 - from any app that shares a **`geo:`** link,
 - or as **plain coordinates** in shared text, like `47.42122, 10.98526` from a chat message.
